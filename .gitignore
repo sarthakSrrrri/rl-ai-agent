@@ -1,0 +1,56 @@
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment files
+*.env
+
+# Test and coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+pytest_cache/
+coverage.xml
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter and notebooks
+.ipynb_checkpoints/
+
+# Django or Flask specific
+*.log
+instance/
+*.sqlite3
+
+# MyPy, PyLint, PyRight
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Local data files
+*.db
+*.sqlite
